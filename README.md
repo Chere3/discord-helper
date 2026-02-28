@@ -1,60 +1,51 @@
-# Askbot - Your Discord Question and Answer Bot
+# discord-helper (Askbot)
 
-Askbot is a versatile Discord bot designed to facilitate question and answer interactions in forums. It can provide answers using GPT or other models, correct poorly formatted titles, generate question titles, handle mixed messages and slash commands, and integrate with GPT 3.5.
+Discord forum assistant that helps with question triage and answer generation using AI.
 
-## Prerequisites
+## What it does
 
-Before getting started, make sure you have the following:
+- Responds to forum questions with AI-generated answers
+- Helps standardize poorly formatted question titles
+- Supports mixed interactions (forum flow + slash commands)
+- Built with `discord.js` + Bun runtime
 
--   [Bun 1.0.0](https://github.com/bun/bun)
--   A Discord bot token
--   An OpenAI API key
+## Tech stack
 
-## Installation
+- Bun
+- TypeScript
+- discord.js v14
+- OpenAI SDK
 
-Clone the repository using the following command:
+## Requirements
 
-```bash
-git clone git@github.com:chere3/askbot.git
-```
+- Bun `>=1.0.0`
+- Discord bot token
+- OpenAI API key
 
-## Usage
-
-Follow these steps to set up and run the bot:
-
-1. Install dependencies:
+## Setup
 
 ```bash
 bun install
+cp .env.example .env
 ```
 
-2. Create a `.env` file in the root directory of the project and add the following:
+Fill `.env` values:
 
-```env
-DISCORD_TOKEN=<your_discord_bot_token>
-OPENAI_API_KEY=<your_openai_api_key>
-```
+- `AskBot_TOKEN`
+- `OPENAI_API_KEY`
 
-3. Start the bot:
+## Scripts
 
-```bash
-bun run
-```
+- `bun run dev` → run in watch mode
+- `bun run build` → compile bot to `dist/`
+- `bun run run` → build and execute compiled output
+- `bun run lint` → lint TypeScript sources
 
-## Features
+## Project hygiene
 
--   Answer questions in forums
--   Correct poorly formatted titles in forums
--   Generate titles for questions
--   Handle mixed messages and slash commands
--   Seamless integration with GPT 3.5
-
-## Contributing
-
-We welcome contributions from the community. If you have any ideas or improvements, please open an issue to discuss them before submitting a pull request.
+- Roadmap: [ROADMAP.md](./ROADMAP.md)
+- Suggested next step: add CI checks and startup config validation
 
 ## License
 
-This project is licensed under the [MIT License](https://choosealicense.com/licenses/mit/). Feel free to use and modify it according to your needs.
-
-Happy questioning and answering with Askbot! 🤖💬
+MIT
