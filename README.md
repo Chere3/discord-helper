@@ -40,11 +40,15 @@ Fill `.env` values:
 - `bun run build` → compile bot to `dist/`
 - `bun run run` → build and execute compiled output
 - `bun run lint` → lint TypeScript sources
+- `bun run typecheck` → validate TypeScript types
+- `bun run check` → run lint + typecheck + build
 
 ## Project hygiene
 
 - Roadmap: [ROADMAP.md](./ROADMAP.md)
-- Suggested next step: add CI checks and startup config validation
+- Contributor guide: [CONTRIBUTING.md](./CONTRIBUTING.md)
+- CI workflow: [`.github/workflows/ci.yml`](./.github/workflows/ci.yml)
+- Runtime now validates required environment variables at startup (fail-fast)
 
 ## License
 
